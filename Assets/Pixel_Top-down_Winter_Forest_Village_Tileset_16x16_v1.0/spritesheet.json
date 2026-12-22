@@ -1,0 +1,1277 @@
+{
+ "meta": {
+  "name": "Pixel Top-down Winter Forest Village Tileset 16x16",
+  "tile_size": 16,
+  "image": "spritesheet.png",
+  "count": 181
+ },
+ "frames": {
+  "snow_tl": {
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snow_top": {
+   "x": 16,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snow_tr": {
+   "x": 32,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snow_left": {
+   "x": 48,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snow_center": {
+   "x": 64,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snow_right": {
+   "x": 80,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snow_bl": {
+   "x": 96,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snow_bottom": {
+   "x": 112,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snow_br": {
+   "x": 128,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snow_fill_b": {
+   "x": 144,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snow_block": {
+   "x": 160,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snowpath_tl": {
+   "x": 176,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snowpath_top": {
+   "x": 192,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snowpath_tr": {
+   "x": 208,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snowpath_left": {
+   "x": 224,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snowpath_center": {
+   "x": 240,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snowpath_right": {
+   "x": 256,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snowpath_bl": {
+   "x": 272,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snowpath_bottom": {
+   "x": 288,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snowpath_br": {
+   "x": 304,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snowpath_fill_b": {
+   "x": 320,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "snowpath_block": {
+   "x": 336,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "planks_tl": {
+   "x": 352,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "planks_top": {
+   "x": 368,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "planks_tr": {
+   "x": 384,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "planks_left": {
+   "x": 400,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "planks_center": {
+   "x": 416,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "planks_right": {
+   "x": 432,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "planks_bl": {
+   "x": 448,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "planks_bottom": {
+   "x": 464,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "planks_br": {
+   "x": 480,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "planks_fill_b": {
+   "x": 496,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "planks_block": {
+   "x": 0,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cobble_tl": {
+   "x": 16,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cobble_top": {
+   "x": 32,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cobble_tr": {
+   "x": 48,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cobble_left": {
+   "x": 64,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cobble_center": {
+   "x": 80,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cobble_right": {
+   "x": 96,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cobble_bl": {
+   "x": 112,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cobble_bottom": {
+   "x": 128,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cobble_br": {
+   "x": 144,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cobble_fill_b": {
+   "x": 160,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cobble_block": {
+   "x": 176,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "ice_tl": {
+   "x": 192,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "ice_top": {
+   "x": 208,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "ice_tr": {
+   "x": 224,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "ice_left": {
+   "x": 240,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "ice_center": {
+   "x": 256,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "ice_right": {
+   "x": 272,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "ice_bl": {
+   "x": 288,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "ice_bottom": {
+   "x": 304,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "ice_br": {
+   "x": 320,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "ice_fill_b": {
+   "x": 336,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "ice_block": {
+   "x": 352,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "frost_tl": {
+   "x": 368,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "frost_top": {
+   "x": 384,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "frost_tr": {
+   "x": 400,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "frost_left": {
+   "x": 416,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "frost_center": {
+   "x": 432,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "frost_right": {
+   "x": 448,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "frost_bl": {
+   "x": 464,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "frost_bottom": {
+   "x": 480,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "frost_br": {
+   "x": 496,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "frost_fill_b": {
+   "x": 0,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "frost_block": {
+   "x": 16,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "mud_tl": {
+   "x": 32,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "mud_top": {
+   "x": 48,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "mud_tr": {
+   "x": 64,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "mud_left": {
+   "x": 80,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "mud_center": {
+   "x": 96,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "mud_right": {
+   "x": 112,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "mud_bl": {
+   "x": 128,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "mud_bottom": {
+   "x": 144,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "mud_br": {
+   "x": 160,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "mud_fill_b": {
+   "x": 176,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "mud_block": {
+   "x": 192,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "water_deep": {
+   "x": 208,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "water"
+  },
+  "water_deep_b": {
+   "x": 224,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "water"
+  },
+  "water_shallow": {
+   "x": 240,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "water"
+  },
+  "water_wave": {
+   "x": 256,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "water"
+  },
+  "shore_top": {
+   "x": 272,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "water"
+  },
+  "shore_bottom": {
+   "x": 288,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "water"
+  },
+  "shore_left": {
+   "x": 304,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "water"
+  },
+  "shore_right": {
+   "x": 320,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "water"
+  },
+  "shore_tl": {
+   "x": 336,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "water"
+  },
+  "shore_tr": {
+   "x": 352,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "water"
+  },
+  "shore_bl": {
+   "x": 368,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "water"
+  },
+  "shore_br": {
+   "x": 384,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "water"
+  },
+  "shore_inner_tl": {
+   "x": 400,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "water"
+  },
+  "shore_inner_tr": {
+   "x": 416,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "water"
+  },
+  "shore_inner_bl": {
+   "x": 432,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "water"
+  },
+  "shore_inner_br": {
+   "x": 448,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "water"
+  },
+  "roof_snow_cabin": {
+   "x": 464,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "buildings"
+  },
+  "roof_snow_house": {
+   "x": 480,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "buildings"
+  },
+  "wall_cabin_wood": {
+   "x": 496,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "buildings"
+  },
+  "wall_window_glow": {
+   "x": 0,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "buildings"
+  },
+  "wall_door_cabin": {
+   "x": 16,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "buildings"
+  },
+  "wall_brick_snow": {
+   "x": 32,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "buildings"
+  },
+  "wall_stable": {
+   "x": 48,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "buildings"
+  },
+  "wall_chimney_smoke": {
+   "x": 64,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "buildings"
+  },
+  "awning_snow_red": {
+   "x": 80,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "buildings"
+  },
+  "awning_snow_blue": {
+   "x": 96,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "buildings"
+  },
+  "awning_snow_green": {
+   "x": 112,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "buildings"
+  },
+  "sign_cabin": {
+   "x": 128,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "buildings"
+  },
+  "sign_winter_shop": {
+   "x": 144,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "buildings"
+  },
+  "gate_snow": {
+   "x": 160,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "buildings"
+  },
+  "stall_counter": {
+   "x": 176,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "canopy_red": {
+   "x": 192,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "canopy_blue": {
+   "x": 208,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "canopy_purple": {
+   "x": 224,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "canopy_gold": {
+   "x": 240,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "canopy_green": {
+   "x": 256,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "goods_cocoa": {
+   "x": 272,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "goods_bread": {
+   "x": 288,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "goods_firewood": {
+   "x": 304,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "goods_scarf": {
+   "x": 320,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "goods_snowglobe": {
+   "x": 336,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "goods_skates": {
+   "x": 352,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "goods_gingerbread": {
+   "x": 368,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "goods_chestnuts": {
+   "x": 384,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "goods_yarn": {
+   "x": 400,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "goods_candle": {
+   "x": 416,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "goods_ornament": {
+   "x": 432,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "stall_sign": {
+   "x": 448,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "market"
+  },
+  "pine_snow": {
+   "x": 464,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "nature"
+  },
+  "spruce_snow": {
+   "x": 480,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "nature"
+  },
+  "bare_tree": {
+   "x": 496,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "nature"
+  },
+  "pine_small_snow": {
+   "x": 0,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "nature"
+  },
+  "snowdrift": {
+   "x": 16,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "nature"
+  },
+  "bush_snow": {
+   "x": 32,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "nature"
+  },
+  "rock_snow": {
+   "x": 48,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "nature"
+  },
+  "ice_rock": {
+   "x": 64,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "nature"
+  },
+  "berry_bush": {
+   "x": 80,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "nature"
+  },
+  "frozen_reeds": {
+   "x": 96,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "nature"
+  },
+  "snow_pile": {
+   "x": 112,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "nature"
+  },
+  "footprints": {
+   "x": 128,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "nature"
+  },
+  "icicles": {
+   "x": 144,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "nature"
+  },
+  "paper_lantern_red": {
+   "x": 160,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "paper_lantern_blue": {
+   "x": 176,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "paper_lantern_gold": {
+   "x": 192,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "paper_lantern_green": {
+   "x": 208,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "lantern_post_snow": {
+   "x": 224,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "lantern_string_snow": {
+   "x": 240,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "fence_wood": {
+   "x": 256,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "fence_snow": {
+   "x": 272,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "firewood_stack": {
+   "x": 288,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "sled": {
+   "x": 304,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "skis": {
+   "x": 320,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "ice_skates": {
+   "x": 336,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "snowman_small": {
+   "x": 352,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "village_well": {
+   "x": 368,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "mug_hot": {
+   "x": 384,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "signpost_snow": {
+   "x": 400,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "crate_snow": {
+   "x": 416,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "bench_snow": {
+   "x": 432,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "basket_snow": {
+   "x": 448,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "villager_man": {
+   "x": 464,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "characters"
+  },
+  "villager_woman": {
+   "x": 480,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "characters"
+  },
+  "child_winter": {
+   "x": 496,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "characters"
+  },
+  "elder": {
+   "x": 0,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "characters"
+  },
+  "lumberjack": {
+   "x": 16,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "characters"
+  },
+  "snowman_char": {
+   "x": 32,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "characters"
+  },
+  "deer": {
+   "x": 48,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "characters"
+  },
+  "fox": {
+   "x": 64,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "characters"
+  },
+  "rabbit": {
+   "x": 80,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "characters"
+  },
+  "dog_winter": {
+   "x": 96,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "characters"
+  },
+  "cat_winter": {
+   "x": 112,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "characters"
+  },
+  "skier": {
+   "x": 128,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "characters"
+  },
+  "snowflake": {
+   "x": 144,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "hot_cocoa": {
+   "x": 160,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "mitten": {
+   "x": 176,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "scarf": {
+   "x": 192,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "ornament": {
+   "x": 208,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "candy_cane": {
+   "x": 224,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "snow_globe": {
+   "x": 240,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "ice_crystal": {
+   "x": 256,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "pinecone": {
+   "x": 272,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "star_topper": {
+   "x": 288,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "carrot": {
+   "x": 304,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "bell": {
+   "x": 320,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  }
+ }
+}

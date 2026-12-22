@@ -1,0 +1,20 @@
+{
+ "title": "Frostline Villagers: Cozy Winter Pixel Character Sprites (Lite)",
+ "version": "1.0",
+ "characters": 2,
+ "outfit_variants": 0,
+ "sprite_sheets": 2,
+ "frames": 54,
+ "animations": 18,
+ "frame_size": [
+  16,
+  24
+ ],
+ "scales": [
+  1,
+  2,
+  3
+ ],
+ "colours": 35,
+ "generative_ai": false
+}

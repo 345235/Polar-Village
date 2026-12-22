@@ -1,0 +1,8 @@
+Frostline Villagers: Cozy Winter Pixel Character Sprites v1.0 - Credits
+
+Art, code and design: Cozy Corner Games (Julian Oosthuizen, trading as Cozy Corner Games).
+How it was made: every character frame was drawn programmatically with Python, NumPy and Pillow from hand-authored ASCII pixel patterns (heads, outfits, accessories) and coded walk, idle, wave and sit poses, then checked by eye at 1x and 4x. No generative AI and no third-party art was used.
+Palette: the Winter Hearth / Frostline palette (35 colours used here), shared with the Winter Hearth Pixel UI Kit and the Frostline Pixel Tileset, plus three skin-tone ramps.
+Demo: the sample village map and tiles in demo/ are from our own Frostline Pixel Tileset. No third-party code is bundled; the demo is plain JavaScript written for this pack.
+
+Credit line if you'd like to use one: "Characters: Frostline Villagers by Cozy Corner Games"

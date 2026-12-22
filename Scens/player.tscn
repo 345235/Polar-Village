@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cpo7capckkhst"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2cjux"]
+
+[node name="player" type="CharacterBody2D" unique_id=1100241746]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=611847584]
+sprite_frames = SubResource("SpriteFrames_2cjux")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=970467804]

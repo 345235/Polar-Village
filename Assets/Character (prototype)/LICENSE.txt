@@ -1,0 +1,27 @@
+Frostline Villagers - Licence
+Copyright (c) 2026 Julian Oosthuizen, trading as Cozy Corner Games. All rights reserved.
+
+In plain English
+----------------
+When you buy or download Frostline Villagers (or its free Lite edition) you get a licence to use it. You are not buying the copyright.
+
+YOU CAN
+- Use the character sprites in any number of games, apps, prototypes, game-jam entries, websites or videos, free or commercial, on any platform.
+- Edit, recolour, resize, re-pack, re-animate and combine them for your own projects.
+- Share them with the other members of your own team or studio who work on the same project.
+- Ship them inside your finished game or app (they will naturally be extractable from the build; that's fine).
+- Show screenshots, trailers and devlogs of your game that contain them.
+- Credit is appreciated ("Characters by Cozy Corner Games") but it is not required.
+
+YOU CAN'T
+- Resell, sublicense, give away or redistribute the assets, on their own or modified, in any form that lets other people use them as assets. This includes other asset packs, sprite packs, templates, game-engine asset stores, bundles, "free asset" sites and public repositories of source art.
+- Claim you made the original art.
+- Use the assets, or any part of them, to train, fine-tune or evaluate generative AI or machine-learning models, or include them in datasets for that purpose.
+
+The demo code (demo/index.html) may be copied into your own projects freely. The sample village map and tiles inside demo/ come from our Frostline Pixel Tileset and are included only so the demo runs; they are covered by this same licence for use inside the demo, but are not a copy of the full tileset.
+
+NO WARRANTY
+-----------
+The assets are provided "as is", without warranty of any kind. To the extent allowed by law, the licensor is not liable for any claim or damages arising from their use.
+
+Questions, or need a different licence? Get in touch via https://cozycornergames.com.
