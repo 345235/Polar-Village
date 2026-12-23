@@ -1,3 +1,40 @@
 [gd_scene format=3 uid="uid://joy0f4uh2rwk"]
 
+[ext_resource type="PackedScene" uid="uid://cpo7capckkhst" path="res://Scens/player.tscn" id="1_f7boa"]
+[ext_resource type="Texture2D" uid="uid://5lvcoj5q1bx" path="res://Assets/Pixel_Top-down_Winter_Forest_Village_Tileset_16x16_v1.0/PNG/native/water/water_shallow.png" id="1_s27x0"]
+[ext_resource type="Texture2D" uid="uid://xun5fstnoinj" path="res://Assets/Pixel_Top-down_Winter_Forest_Village_Tileset_16x16_v1.0/PNG/native/water/water_deep.png" id="2_7axkf"]
+[ext_resource type="PackedScene" uid="uid://bpax5c3p16ek3" path="res://Scens/plank.tscn" id="3_s27x0"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_2cjux"]
+normal = Vector2(-0.99996954, -0.007812251)
+distance = -177.68369
+
 [node name="Main" type="Node2D" unique_id=1756050454]
+
+[node name="WaterShallow" type="Sprite2D" parent="." unique_id=1929706803]
+texture_filter = 1
+position = Vector2(772, 412)
+scale = Vector2(46.3125, 16.125)
+texture = ExtResource("1_s27x0")
+
+[node name="WaterDeep" type="Sprite2D" parent="." unique_id=1683772601]
+texture_filter = 1
+position = Vector2(774.5, 147)
+scale = Vector2(45.687496, 17.125)
+texture = ExtResource("2_7axkf")
+
+[node name="Plank" parent="." unique_id=1061057409 instance=ExtResource("3_s27x0")]
+position = Vector2(-34, 29)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Plank" unique_id=680209692]
+position = Vector2(210.00002, 72.00001)
+scale = Vector2(1.165, 1.165)
+shape = SubResource("WorldBoundaryShape2D_2cjux")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Plank" unique_id=551034202]
+position = Vector2(210.00002, 175)
+scale = Vector2(1.165, 1.165)
+shape = SubResource("WorldBoundaryShape2D_2cjux")
+
+[node name="player" parent="." unique_id=1100241746 instance=ExtResource("1_f7boa")]
+position = Vector2(90.000015, 11)

@@ -1,10 +1,150 @@
 [gd_scene format=3 uid="uid://cpo7capckkhst"]
 
+[ext_resource type="Script" uid="uid://datmb3gaea0ox" path="res://Scripts/player.gd" id="1_y1jf2"]
+[ext_resource type="Texture2D" uid="uid://dye42s46746nl" path="res://Assets/Character (prototype)/atlas/frostline-villagers@1x.png" id="1_yo08b"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y1jf2"]
+atlas = ExtResource("1_yo08b")
+region = Rect2(0, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_or86s"]
+atlas = ExtResource("1_yo08b")
+region = Rect2(16, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u66df"]
+atlas = ExtResource("1_yo08b")
+region = Rect2(32, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bngc5"]
+atlas = ExtResource("1_yo08b")
+region = Rect2(48, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nw0oj"]
+atlas = ExtResource("1_yo08b")
+region = Rect2(0, 96, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_inxhq"]
+atlas = ExtResource("1_yo08b")
+region = Rect2(16, 96, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x62fq"]
+atlas = ExtResource("1_yo08b")
+region = Rect2(0, 72, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_foj4p"]
+atlas = ExtResource("1_yo08b")
+region = Rect2(16, 72, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mg307"]
+atlas = ExtResource("1_yo08b")
+region = Rect2(32, 72, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_blh1l"]
+atlas = ExtResource("1_yo08b")
+region = Rect2(48, 72, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ft64u"]
+atlas = ExtResource("1_yo08b")
+region = Rect2(0, 24, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1vbgy"]
+atlas = ExtResource("1_yo08b")
+region = Rect2(16, 24, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7caid"]
+atlas = ExtResource("1_yo08b")
+region = Rect2(32, 24, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y1s5t"]
+atlas = ExtResource("1_yo08b")
+region = Rect2(48, 24, 16, 24)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_2cjux"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y1jf2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_or86s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u66df")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bngc5")
+}],
+"loop": 1,
+"name": &"Down-walk",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nw0oj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_inxhq")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x62fq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_foj4p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mg307")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_blh1l")
+}],
+"loop": 1,
+"name": &"Up-walk",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ft64u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1vbgy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7caid")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y1s5t")
+}],
+"loop": 1,
+"name": &"Walk",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4tq17"]
+size = Vector2(130, 153.5)
 
 [node name="player" type="CharacterBody2D" unique_id=1100241746]
+scale = Vector2(0.515, 0.515)
+script = ExtResource("1_y1jf2")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=611847584]
+texture_filter = 1
+position = Vector2(0, -1)
+scale = Vector2(18.399624, 19.59902)
 sprite_frames = SubResource("SpriteFrames_2cjux")
+animation = &"Walk"
+autoplay = "Idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=970467804]
+position = Vector2(3, 0.25)
+scale = Vector2(2.0444026, 3.0152333)
+shape = SubResource("RectangleShape2D_4tq17")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=655543608]
+position = Vector2(-7949.5146, -4467.9614)
+ignore_rotation = false
+zoom = Vector2(-0.3, -0.3)

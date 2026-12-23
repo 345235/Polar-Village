@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bpax5c3p16ek3"]
+
+[ext_resource type="Texture2D" uid="uid://cyac0g4n5ce1j" path="res://Assets/Pixel_Top-down_Winter_Forest_Village_Tileset_16x16_v1.0/PNG/native/terrain/planks_br.png" id="1_b7yfv"]
+
+[node name="Plank" type="StaticBody2D" unique_id=1061057409]
+
+[node name="Planks" type="Sprite2D" parent="." unique_id=561892630]
+texture_filter = 1
+position = Vector2(122.000015, 134.5)
+scale = Vector2(41.75, 18.9375)
+texture = ExtResource("1_b7yfv")
