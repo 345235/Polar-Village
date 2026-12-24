@@ -136,8 +136,9 @@ texture_filter = 1
 position = Vector2(0, -1)
 scale = Vector2(18.399624, 19.59902)
 sprite_frames = SubResource("SpriteFrames_2cjux")
-animation = &"Walk"
+animation = &"Idle"
 autoplay = "Idle"
+frame_progress = 0.48500973
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=970467804]
 position = Vector2(3, 0.25)

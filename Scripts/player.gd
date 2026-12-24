@@ -13,9 +13,16 @@ func _physics_process(delta: float) -> void:
 
 	if velocity.x > 1 or velocity.x < -1:
 		animated_sprite_2d.animation = "Walk"
+	elif velocity.y > -1 :
+		animated_sprite_2d.animation = "Up-walk"
+	elif velocity.y > 1 :
+		animated_sprite_2d.animation="Down-walk"
 	else :
 		animated_sprite_2d.animation = "Idle"
 
+
+	
+		
 	
 	var direction_x := Input.get_axis("Left", "Right")
 	if direction_x:
@@ -32,3 +39,8 @@ func _physics_process(delta: float) -> void:
 	
 
 	move_and_slide()
+	
+	if direction_x == 1.0 :
+		animated_sprite_2d.flip_h = true
+	if direction_x == -1.0 :
+		animated_sprite_2d.flip_h = false
