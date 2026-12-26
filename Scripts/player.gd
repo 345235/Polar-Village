@@ -3,27 +3,27 @@ extends CharacterBody2D
 
 
 const SPEED = 500.0
-const JUMP_VELOCITY = -400.0
+
 
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
-
-	if velocity.x > 1 or velocity.x < -1:
-		animated_sprite_2d.animation = "Walk"
-	elif velocity.y > -1 :
-		animated_sprite_2d.animation = "Up-walk"
-	elif velocity.y > 1 :
-		animated_sprite_2d.animation="Down-walk"
-	else :
-		animated_sprite_2d.animation = "Idle"
-
-
-	
 		
 	
+		
+	if velocity.x > 1 or velocity.x < -1:
+		animated_sprite_2d.animation = "Walk"
+	elif velocity.y > 0 : 
+		animated_sprite_2d.animation = "Down-walk"
+	elif velocity.y < -1 : 
+		animated_sprite_2d.animation = "Up-walk"
+	
+	elif velocity.y or velocity.x == 0 :
+		animated_sprite_2d.animation = "Idle"
+		
+
 	var direction_x := Input.get_axis("Left", "Right")
 	if direction_x:
 		velocity.x = direction_x * SPEED 
@@ -35,12 +35,10 @@ func _physics_process(delta: float) -> void:
 		velocity.y = direction_y*SPEED
 	else :
 		velocity.y = move_toward(velocity.x, 0, SPEED)
-		
-	
 
 	move_and_slide()
 	
-	if direction_x == 1.0 :
-		animated_sprite_2d.flip_h = true
-	if direction_x == -1.0 :
-		animated_sprite_2d.flip_h = false
+	if direction_x == 1.0:
+		animated_sprite_2d. flip_h = true
+	elif direction_x == -1.0:
+		animated_sprite_2d. flip_h = false
